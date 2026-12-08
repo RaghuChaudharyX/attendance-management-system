@@ -1,0 +1,623 @@
+{
+ "batch": "BCA-5",
+ "semester": "BCA 5th Sem (Session 2026)",
+ "teachers": [
+  {
+   "key": "php",
+   "name": "Mr. Saksham",
+   "email": "saksham@test.com"
+  },
+  {
+   "key": "oe1",
+   "name": "Ms. Ruchita Duggal",
+   "email": "ruchita@test.com"
+  },
+  {
+   "key": "e1",
+   "name": "Dr. Gagandeep Kaur",
+   "email": "gagandeepkaur@test.com"
+  },
+  {
+   "key": "e2",
+   "name": "Mr. Gagandeep Singh",
+   "email": "gagandeepsingh@test.com"
+  },
+  {
+   "key": "proj",
+   "name": "Project Mentor (As Assigned)",
+   "email": "project@test.com"
+  },
+  {
+   "key": "mpd",
+   "name": "Dr. Amandeep Kaur",
+   "email": "amandeepkaur@test.com"
+  },
+  {
+   "key": "mpd2",
+   "name": "Ms. Satwinder Kaur",
+   "email": "satwinderkaur@test.com"
+  }
+ ],
+ "subjects": [
+  {
+   "key": "php",
+   "name": "Programming in PHP",
+   "code": "PHP",
+   "teacher": "php"
+  },
+  {
+   "key": "oe1",
+   "name": "Information Security",
+   "code": "OE-I",
+   "teacher": "oe1"
+  },
+  {
+   "key": "e1",
+   "name": "Data Warehouse and Mining",
+   "code": "E-I",
+   "teacher": "e1"
+  },
+  {
+   "key": "e2",
+   "name": "Cloud Computing",
+   "code": "E-II",
+   "teacher": "e2"
+  },
+  {
+   "key": "proj",
+   "name": "Minor Project",
+   "code": "PROJECT",
+   "teacher": "proj"
+  },
+  {
+   "key": "mpd",
+   "name": "Mentoring and Professional Development",
+   "code": "MPD",
+   "teacher": "mpd"
+  }
+ ],
+ "timetable": [
+  {
+   "day": 1,
+   "subject": "e1",
+   "type": "Lab",
+   "startTime": "09:00",
+   "endTime": "11:00",
+   "room": "Lab 403"
+  },
+  {
+   "day": 1,
+   "subject": "e2",
+   "type": "Lecture",
+   "startTime": "12:00",
+   "endTime": "13:00",
+   "room": "A-210"
+  },
+  {
+   "day": 1,
+   "subject": "php",
+   "type": "Lecture",
+   "startTime": "14:00",
+   "endTime": "15:00",
+   "room": "A-111"
+  },
+  {
+   "day": 1,
+   "subject": "e1",
+   "type": "Tutorial",
+   "startTime": "15:00",
+   "endTime": "16:00",
+   "room": "A-111"
+  },
+  {
+   "day": 2,
+   "subject": "oe1",
+   "type": "Lecture",
+   "startTime": "10:00",
+   "endTime": "11:00",
+   "room": "A-111"
+  },
+  {
+   "day": 2,
+   "subject": "e2",
+   "type": "Lecture",
+   "startTime": "11:00",
+   "endTime": "12:00",
+   "room": "A-210"
+  },
+  {
+   "day": 2,
+   "subject": "e1",
+   "type": "Lecture",
+   "startTime": "12:00",
+   "endTime": "13:00",
+   "room": "A-210"
+  },
+  {
+   "day": 2,
+   "subject": "e1",
+   "type": "Lecture",
+   "startTime": "14:00",
+   "endTime": "15:00",
+   "room": "A-410"
+  },
+  {
+   "day": 2,
+   "subject": "proj",
+   "type": "Project",
+   "startTime": "15:00",
+   "endTime": "17:00",
+   "room": "Lab CC-5"
+  },
+  {
+   "day": 3,
+   "subject": "php",
+   "type": "Lecture",
+   "startTime": "09:00",
+   "endTime": "10:00",
+   "room": "A-410"
+  },
+  {
+   "day": 3,
+   "subject": "e2",
+   "type": "Lecture",
+   "startTime": "10:00",
+   "endTime": "11:00",
+   "room": "A-301"
+  },
+  {
+   "day": 3,
+   "subject": "e2",
+   "type": "Lab",
+   "startTime": "11:00",
+   "endTime": "13:00",
+   "room": "Lab CC2"
+  },
+  {
+   "day": 3,
+   "subject": "e2",
+   "type": "Tutorial",
+   "startTime": "14:00",
+   "endTime": "15:00",
+   "room": "A-410"
+  },
+  {
+   "day": 3,
+   "subject": "mpd",
+   "type": "Mentoring",
+   "startTime": "15:00",
+   "endTime": "16:00",
+   "room": ""
+  },
+  {
+   "day": 4,
+   "subject": "e1",
+   "type": "Lecture",
+   "startTime": "09:00",
+   "endTime": "10:00",
+   "room": "A-401"
+  },
+  {
+   "day": 4,
+   "subject": "oe1",
+   "type": "Lecture",
+   "startTime": "12:00",
+   "endTime": "13:00",
+   "room": "A-210"
+  },
+  {
+   "day": 4,
+   "subject": "oe1",
+   "type": "Tutorial",
+   "startTime": "14:00",
+   "endTime": "15:00",
+   "room": "A-401"
+  },
+  {
+   "day": 4,
+   "subject": "php",
+   "type": "Lab",
+   "startTime": "15:00",
+   "endTime": "17:00",
+   "room": "Lab CC5"
+  },
+  {
+   "day": 5,
+   "subject": "e1",
+   "type": "Lab",
+   "startTime": "09:00",
+   "endTime": "11:00",
+   "room": "Lab 403"
+  },
+  {
+   "day": 5,
+   "subject": "e2",
+   "type": "Lab",
+   "startTime": "11:00",
+   "endTime": "13:00",
+   "room": "Lab 403"
+  },
+  {
+   "day": 5,
+   "subject": "php",
+   "type": "Lecture",
+   "startTime": "14:00",
+   "endTime": "15:00",
+   "room": "A-404"
+  },
+  {
+   "day": 5,
+   "subject": "oe1",
+   "type": "Lecture",
+   "startTime": "15:00",
+   "endTime": "16:00",
+   "room": "A-210"
+  }
+ ],
+ "students": [
+  {
+   "name": "Abhi Nandan",
+   "rollNo": "2437973"
+  },
+  {
+   "name": "Ajeet Kumar",
+   "rollNo": "2437975"
+  },
+  {
+   "name": "Amarjot Singh",
+   "rollNo": "2437976"
+  },
+  {
+   "name": "Amritpal Singh",
+   "rollNo": "2437977"
+  },
+  {
+   "name": "Ananya",
+   "rollNo": "2437978"
+  },
+  {
+   "name": "Angel Sobti",
+   "rollNo": "2437979"
+  },
+  {
+   "name": "Anmolpreet Singh",
+   "rollNo": "2437981"
+  },
+  {
+   "name": "Anoop",
+   "rollNo": "2437983"
+  },
+  {
+   "name": "Anjali",
+   "rollNo": "2437980"
+  },
+  {
+   "name": "Annu Kumari",
+   "rollNo": "2437982"
+  },
+  {
+   "name": "Armaan Singh",
+   "rollNo": "2437984"
+  },
+  {
+   "name": "Arman",
+   "rollNo": "2437985"
+  },
+  {
+   "name": "Arwinder Singh",
+   "rollNo": "2437986"
+  },
+  {
+   "name": "Ashwani Kumar",
+   "rollNo": "2437988"
+  },
+  {
+   "name": "Bhagwant Kaur",
+   "rollNo": "2437990"
+  },
+  {
+   "name": "Bobish Gautam",
+   "rollNo": "2437991"
+  },
+  {
+   "name": "Dilpreert Singh",
+   "rollNo": "2437993"
+  },
+  {
+   "name": "Dipesh Kumar",
+   "rollNo": "2437994"
+  },
+  {
+   "name": "Eknoor Kaur Dhillon",
+   "rollNo": "2437995"
+  },
+  {
+   "name": "Gagandeep Kaur",
+   "rollNo": "2437997"
+  },
+  {
+   "name": "Garima",
+   "rollNo": "2437998"
+  },
+  {
+   "name": "Gungun",
+   "rollNo": "2437999"
+  },
+  {
+   "name": "Gurkirat Singh Thabal",
+   "rollNo": "2438000"
+  },
+  {
+   "name": "Gurpreet Singh",
+   "rollNo": "2438001"
+  },
+  {
+   "name": "Hargunveer Singh",
+   "rollNo": "2438002"
+  },
+  {
+   "name": "Hargurpreet Kaur Khalsa",
+   "rollNo": "2438003"
+  },
+  {
+   "name": "Harkirat Singh",
+   "rollNo": "2438004"
+  },
+  {
+   "name": "Harman Singh",
+   "rollNo": "2438006"
+  },
+  {
+   "name": "Harman Vir Singh",
+   "rollNo": "2438007"
+  },
+  {
+   "name": "Harpreet Kaur",
+   "rollNo": "2438008"
+  },
+  {
+   "name": "Harpreet Singh",
+   "rollNo": "2438009"
+  },
+  {
+   "name": "Harshit Jainath",
+   "rollNo": "2438010"
+  },
+  {
+   "name": "Harshit Kumar",
+   "rollNo": "2438011"
+  },
+  {
+   "name": "Harwinder Singh",
+   "rollNo": "2438012"
+  },
+  {
+   "name": "Jasarat Ali Malik",
+   "rollNo": "2438013"
+  },
+  {
+   "name": "Jashan Sharma",
+   "rollNo": "2438014"
+  },
+  {
+   "name": "Jashandeep Kaur",
+   "rollNo": "2438015"
+  },
+  {
+   "name": "Jashandeep Singh",
+   "rollNo": "2438016"
+  },
+  {
+   "name": "Jaskaran Singh",
+   "rollNo": "2438017"
+  },
+  {
+   "name": "Jaskirat Singh",
+   "rollNo": "2438018"
+  },
+  {
+   "name": "Jaspreet Kaur",
+   "rollNo": "2438019"
+  },
+  {
+   "name": "Jaspreet Kaur",
+   "rollNo": "2438020"
+  },
+  {
+   "name": "Johan Sahota",
+   "rollNo": "2438021"
+  },
+  {
+   "name": "Kamaljit Singh",
+   "rollNo": "2438022"
+  },
+  {
+   "name": "Karandeep Singh",
+   "rollNo": "2438023"
+  },
+  {
+   "name": "Kiranjeet Kaur",
+   "rollNo": "2438025"
+  },
+  {
+   "name": "Kiranpreet Kaur Deol",
+   "rollNo": "2438026"
+  },
+  {
+   "name": "Komaldeep Kaur",
+   "rollNo": "2438027"
+  },
+  {
+   "name": "Lokesh",
+   "rollNo": "2438029"
+  },
+  {
+   "name": "Mahesh Gautam",
+   "rollNo": "2438030"
+  },
+  {
+   "name": "Mandeep Kaur",
+   "rollNo": "2438031"
+  },
+  {
+   "name": "Manish Jain",
+   "rollNo": "2438032"
+  },
+  {
+   "name": "Manmeet Sahota",
+   "rollNo": "2438033"
+  },
+  {
+   "name": "Mannat",
+   "rollNo": "2438034"
+  },
+  {
+   "name": "Manpreet Singh",
+   "rollNo": "2438035"
+  },
+  {
+   "name": "Mehak",
+   "rollNo": "2438037"
+  },
+  {
+   "name": "Mohit Handa",
+   "rollNo": "2438038"
+  },
+  {
+   "name": "Navdeep Singh",
+   "rollNo": "2438039"
+  },
+  {
+   "name": "Navjot Kaur",
+   "rollNo": "2438040"
+  },
+  {
+   "name": "Navya",
+   "rollNo": "2438042"
+  },
+  {
+   "name": "Nikhil",
+   "rollNo": "2438044"
+  },
+  {
+   "name": "Nirmolak Singh",
+   "rollNo": "2438045"
+  },
+  {
+   "name": "Nitin Mishra",
+   "rollNo": "2438046"
+  },
+  {
+   "name": "Onkar Kadawla",
+   "rollNo": "2438047"
+  },
+  {
+   "name": "Parmveer Singh",
+   "rollNo": "2438048"
+  },
+  {
+   "name": "Piyush Kondal",
+   "rollNo": "2438049"
+  },
+  {
+   "name": "Priya Sandhu",
+   "rollNo": "2438050"
+  },
+  {
+   "name": "Raghu Nandan Kumar",
+   "rollNo": "2438051"
+  },
+  {
+   "name": "Raghvendra Singh",
+   "rollNo": "2438052"
+  },
+  {
+   "name": "Rahul",
+   "rollNo": "2438053"
+  },
+  {
+   "name": "Rinkee Sinha",
+   "rollNo": "2438054"
+  },
+  {
+   "name": "Rohit",
+   "rollNo": "2438055"
+  },
+  {
+   "name": "Sahilpreet Singh",
+   "rollNo": "2438056"
+  },
+  {
+   "name": "Sandeep Kumar",
+   "rollNo": "2438057"
+  },
+  {
+   "name": "Sarwan Kumar",
+   "rollNo": "2438058"
+  },
+  {
+   "name": "Satyam Kumar",
+   "rollNo": "2438059"
+  },
+  {
+   "name": "Sharda Kumari",
+   "rollNo": "2438060"
+  },
+  {
+   "name": "Shivam Wadhwa",
+   "rollNo": "2438061"
+  },
+  {
+   "name": "Shivanshu Shukla",
+   "rollNo": "2438062"
+  },
+  {
+   "name": "Shweta",
+   "rollNo": "2438063"
+  },
+  {
+   "name": "Simranjit Kaur",
+   "rollNo": "2438065"
+  },
+  {
+   "name": "Sonia",
+   "rollNo": "2438066"
+  },
+  {
+   "name": "Sukhpreet Kaur",
+   "rollNo": "2438067"
+  },
+  {
+   "name": "Sunil Kumar",
+   "rollNo": "2438068"
+  },
+  {
+   "name": "Tejinder Singh",
+   "rollNo": "2438069"
+  },
+  {
+   "name": "Tushar",
+   "rollNo": "2438070"
+  },
+  {
+   "name": "Vaibhav Kumar",
+   "rollNo": "2438071"
+  },
+  {
+   "name": "Vandana Kumari",
+   "rollNo": "2438072"
+  },
+  {
+   "name": "Varinderjit Singh",
+   "rollNo": "2438073"
+  },
+  {
+   "name": "Vikaspreet Kaur",
+   "rollNo": "2461581"
+  },
+  {
+   "name": "Navdeep Kaur",
+   "rollNo": "2323359"
+  }
+ ]
+}
